@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotion Detection AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Emotion AI</h1>
+            <p>Upload an image to detect the emotion</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <div id="drop-zone" class="drop-zone">
+                    <span class="drop-zone__prompt">Drop image here or click to upload</span>
+                    <input type="file" name="file" id="file-input" class="file-input" accept="image/*">
+                </div>
+            </div>
+
+            <div id="preview-section" class="preview-section hidden">
+                <div class="image-container">
+                    <img id="image-preview" src="" alt="Preview">
+                </div>
+                <button id="predict-btn" class="btn">Detect Emotion</button>
+            </div>
+
+            <div id="result-section" class="result-section hidden">
+                <div class="result-card">
+                    <h3>Result</h3>
+                    <div class="emotion-display">
+                        <span id="emotion-label" class="emotion-text">---</span>
+                        <span id="confidence-label" class="confidence-text">---</span>
+                    </div>
+                </div>
+                <button id="reset-btn" class="btn secondary">Try Another</button>
+            </div>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Analyzing emotion...</p>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
