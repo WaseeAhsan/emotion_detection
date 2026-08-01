@@ -80,5 +80,4 @@ A full-stack application for detecting emotions from images using a deep learnin
 - **POST `/predict`**: Upload an image file to get the emotion prediction.
   - Body: `multipart/form-data` with `file` key.
 
-## 📄 License
-This project is open-source and available under the [MIT License](LICENSE).
+
